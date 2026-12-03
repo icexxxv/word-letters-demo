@@ -1,0 +1,44 @@
+词间来信 · 图像来源 / Image credits
+
+The following six photographs are used under the Pexels License, which allows commercial use in apps and modification. Each was cropped, color-graded, and optimized as WebP for 词间来信.
+License https://www.pexels.com/license/
+
+lighthouse.webp — 雾灯来信
+Point Reyes Lighthouse in Foggy California Coastline — Stephen Leonardi, Pexels photo 30258095.
+Fog over the lighthouse, keeper’s house, and Pacific cliffs at Point Reyes, California. Prepared as a landscape hero and card image.
+Source https://www.pexels.com/photo/point-reyes-lighthouse-in-foggy-california-coastline-30258095/
+
+library.webp
+Cozy Vintage Library with Wooden Ladder — Guerrero De la Luz, Pexels photo 38841200.
+Warm wooden shelves and a rolling library ladder.
+Source https://www.pexels.com/photo/cozy-vintage-library-with-wooden-ladder-38841200/
+
+garden.webp
+Sunlight over Greenhouse — Szilágyi Szabolcs, Pexels photo 15207230.
+Sunlight and dense foliage beneath a radial glass roof.
+Source https://www.pexels.com/photo/sunlight-over-greenhouse-15207230/
+
+train.webp
+A train is traveling down the tracks with smoke coming out of the engine — Matheus Santana, Pexels photo 27451104.
+A vintage train trailing smoke through a wooded corridor.
+Source https://www.pexels.com/photo/a-train-is-traveling-down-the-tracks-with-smoke-coming-out-of-the-engine-27451104/
+
+mountains.webp
+Landscape Photography of Mountains — Michael Hölzl, Pexels photo 1483214.
+Sunrise over a fog-filled valley in Vorderkrimml, Austria.
+Source https://www.pexels.com/photo/landscape-photography-of-mountains-1483214/
+
+city.webp
+Cars on Road Between High Rise Buildings during Night Time — Josh Hild, Pexels photo 3602154.
+Night traffic and reflections on a wet street in Indianapolis.
+Source https://www.pexels.com/photo/cars-on-road-between-high-rise-buildings-during-night-time-3602154/
+
+science.webp
+Out of this whirl: The Whirlpool Galaxy (M51) and companion galaxy — NASA, ESA, S. Beckwith (STScI), and The Hubble Heritage Team (STScI/AURA).
+Hubble observation heic0506a, released 25 April 2005. Cropped, color-graded, and optimized as WebP for 词间来信.
+Source https://esahubble.org/images/heic0506a/
+Source file https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg
+License Public domain under the NASA/ESA Hubble terms shown at https://commons.wikimedia.org/wiki/File:Messier51_sRGB.jpg#Licensing
+
+icon-192.png, icon-512.png, maskable-512.png, apple-touch-icon.png
+Original 词间来信 artwork, rendered with Pillow. An ivory open book and a gold four-point spark on a forest-green field.
